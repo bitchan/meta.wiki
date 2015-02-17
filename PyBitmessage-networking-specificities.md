@@ -28,6 +28,7 @@
 * Add node to known nodes after version message [receiveDataThread.py#L775](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L775)
 * Validate local ranges in recaddr [receiveDataThread.py#L576](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L576)
 * Only accept stream\*2/stream\*2+1 net_addrs [receiveDataThread.py#L552](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L552)
+* Dumps new nodes to disk every 5 mins [receiveDataThread.py#L602](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L602), [receiveDataThread.py#L776](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L776), [singleCleaner.py#L112](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_singleCleaner.py#L112)
 
 ### Objects
 
@@ -37,3 +38,5 @@
 * Randomly send getdata requests one by one for multiple inv objects not in our inventory on next tick [receiveDataThread.py#L438](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L438), [receiveDataThread.py#L196](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L196)
 * Return requested objects right away from memory of from SQL [receiveDataThread.py#L453](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L453)
 * Do timing attack migitaion by sleeping near constant amount of time [receiveDataThread.py#L386](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L386), [shared.py#L617](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/shared.py#L617), [receiveDataThread.py#L332](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L332)
+* Send all known objects in inv message after establishment [receiveDataThread.py#L288](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L288)
+* Dumps all inventory hashes in memory to disk every 5 mins [singleCleaner.py#L49](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_singleCleaner.py#L49)
