@@ -9,6 +9,8 @@
 * Timeout starts with 20 seconds [outgoingSynSender.py#L95](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L95), [singleListener.py#L114](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_singleListener.py#L114), raising to 600 (10 min) after connection was established [receiveDataThread.py#L265](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L265)
 * Sending pong every 5 mins of no activity to all sockets [singleCleaner.py#L62](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_singleCleaner.py#L62), [sendDataThread.py#L160](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_sendDataThread.py#L160)
 * Also respond to ping command with pong (not used) [receiveDataThread.py#L181](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L181), [receiveDataThread.py#L241](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L241)
+* Send error message and close connection on version message if protocol version ≠ 3 or time not within ± 3 hours [receiveDataThread.py#L724](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L724)
+* Just logs incoming error messages [receiveDataThread.py#L341](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L341)
 
 ### Bootstrap/known nodes
 
