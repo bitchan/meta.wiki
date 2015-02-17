@@ -17,7 +17,7 @@
 * Connecting to 8 random known nodes at startup (if not trusted peer mode) [bitmessagemain.py#L68](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/bitmessagemain.py#L68), [outgoingSynSender.py#L25](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L25)
 * Don't connect/don't accept connections to already connected IPs [outgoingSynSender.py#L51](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L51), [singleListener.py#L105](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_singleListener.py#L105)
 * Don't try to connect to the same peer within 30 mins [outgoingSynSender.py#L57](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L57)
-* Don't accept new known nodes from addr message if already >20000 or net_addr time not withint ± 3 hours [receiveDataThread.py#L594](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L594)
+* Don't accept new known nodes from addr message if already >20000 or net_addr time not within ± 3 hours [receiveDataThread.py#L594](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L594)
 * Update time for known nodes we are connected to (initiated by us) [receiveDataThread.py#L155](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L155)
 * Send net_addr of connected node to others node after establishment [receiveDataThread.py#L275](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L275)
 * Send 1000 random non-private younger than 3 hours net_addrs to connected node after establishment [receiveDataThread.py#L627](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L627)
@@ -28,3 +28,9 @@
 * Only accept stream\*2/stream\*2+1 net_addrs [receiveDataThread.py#L552](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L552)
 
 ### Objects
+
+* Skip inv if we already have >200000 unprocessed invs or >1000 from this peer [receiveDataThread.py#L408](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L408)
+* Don't check whether we asked for received object with getdata [receiveDataThread.py#L373](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L373)
+* Request single inv object not in our inventory right away from the peer [receiveDataThread.py#L407](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L407)
+* Randomly send getdata requests one by one for multiple inv objects not in our inventory on next tick [receiveDataThread.py#L438](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L438), [receiveDataThread.py#L196](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L196)
+* Return requested objects right away from memory of from SQL [receiveDataThread.py#L453](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L453)
