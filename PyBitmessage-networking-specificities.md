@@ -23,7 +23,7 @@
 * Update time for known nodes we are connected to (initiated by us) [receiveDataThread.py#L155](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L155)
 * Send net_addr of connected node to others node after establishment [receiveDataThread.py#L275](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L275)
 * Send 1000 random non-private younger than 3 hours net_addrs to connected node after establishment [receiveDataThread.py#L627](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L627)
-* Addr trusted peer to known nodes [outgoingSynSender.py#L32](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L32)
+* Add trusted peer to known nodes [outgoingSynSender.py#L32](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L32)
 * Delete node to which we failed to connected if we have >1000 nodes and node time older than 48 hours [outgoingSynSender.py#L221](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_outgoingSynSender.py#L221)
 * Add node to known nodes after version message [receiveDataThread.py#L775](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L775)
 * Validate local ranges in recaddr [receiveDataThread.py#L576](https://github.com/Bitmessage/PyBitmessage/blob/0833938ea3e26b7a66ed6cf20539046d19211922/src/class_receiveDataThread.py#L576)
