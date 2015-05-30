@@ -14,4 +14,6 @@ NOTE: This list might be not complete, outdated and not accurate in some senses.
 
 #### Streams
 
+#### Alternative implementations
+
 #### Community
