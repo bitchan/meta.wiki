@@ -16,4 +16,10 @@ NOTE: This list might be not complete, outdated and not accurate in some senses.
 
 #### Alternative implementations
 
+#### Non-hashed addresses
+
+#### TLS
+
+#### Global adversary
+
 #### Community
