@@ -1,0 +1,17 @@
+Here is brief list of things which might be improved in Bitmessage as protocol, as messaging system and as community. More important topics go first.
+
+NOTE: This list might be not complete, outdated and not accurate in some senses.
+
+#### SHA-256 signatures
+
+#### Additional services
+
+#### Better curves
+
+#### PFS
+
+#### Lighten POW
+
+#### Streams
+
+#### Community
