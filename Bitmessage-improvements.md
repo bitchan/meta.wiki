@@ -16,6 +16,8 @@ Main developer also [spend much less time](https://github.com/Bitmessage/PyBitme
 
 #### PFS
 
+
+
 #### Lighten POW
 
 #### Streams
@@ -27,6 +29,12 @@ Main developer also [spend much less time](https://github.com/Bitmessage/PyBitme
 Currently in Bitmessage protocol version 3, Bitmessage address is formed by hashing the signing and encryption public keys and the sender needs to made a [getpubkey request](https://bitmessage.org/wiki/Protocol_specification#getpubkey) at first in order to encrypt the actual message for the recepient.
 
 This might be not optimal because if network doesn't hold the recepient's pubkey (object was expired or for the first communication), the recepient needs to be online in order to impose its pubkey keys. It also creates an additional risk of deanonymization of recepient since it can't just receive message, it needs to send pubkey object at first.
+
+There were at least four ([\[1\]](https://www.reddit.com/r/bitmessage/comments/1ay3kh/why_not_use_the_public_key_directly/), [\[2\]](https://www.reddit.com/r/bitmessage/comments/1kc03b/please_support_nonhashed_addresses), [\[3\]](https://bitmessage.org/forum/index.php?topic=4170), [\[4\]](https://www.reddit.com/r/bitmessage/comments/2kkyfj/bitmessage_lead_developer_requests_feedback_for/)) major discussions regarding non-hashed addresses and two main cons are:
+* Non-hashed addresses are too long
+* The cryptographers consider it to be bad practice to use the same keys for both encryption and signing (both keys can be encoded in address but then it's even longer)
+
+Saying that, there is no strong disapproval against this feature, someone just needs to implement it.
 
 #### Global adversary
 
