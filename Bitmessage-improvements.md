@@ -24,6 +24,10 @@ Main developer also [spend much less time](https://github.com/Bitmessage/PyBitme
 
 #### Alternative implementations
 
+There are a lot of [attempts](https://bitmessage.org/wiki/Developer_Reference) to create implementations of Bitmessage protocols in various languages and alternative clients but the sad fact is: almost all of them are either abandoned or incomplete. The reference client is still the only way to use Bitmessage at desktop and quite a few libraries are actually usable.
+
+This is simlar to community issue: we need to fix it but it's not that simple to attract new users and developers to community.
+
 #### Non-hashed addresses
 
 Currently in Bitmessage protocol version 3, Bitmessage address is formed by hashing the signing and encryption public keys and the sender needs to made a [getpubkey request](https://bitmessage.org/wiki/Protocol_specification#getpubkey) at first in order to encrypt the actual message for the recepient.
@@ -34,7 +38,7 @@ There were at least four ([\[1\]](https://www.reddit.com/r/bitmessage/comments/1
 * Non-hashed addresses are too long
 * The cryptographers consider it to be bad practice to use the same keys for both encryption and signing (both keys can be encoded in address but then it's even longer)
 
-Saying that, there is no strong disapproval against this feature, someone just needs to implement it.
+Saying that, there is no strong disapproval against this improvement, someone just needs to implement it.
 
 #### Global adversary
 
