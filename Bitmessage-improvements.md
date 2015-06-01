@@ -20,6 +20,8 @@ NOTE: This list might be incomplete, outdated or not accurate in some senses.
 
 #### TLS
 
+There is old outgoing [issue](https://github.com/Bitmessage/PyBitmessage/issues/264) for bringing enciphering of inter-node communicatons. Main developer [expressed](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-20543906) his approval of this feature but still no real progress was made. Several commenters [came](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-45957740) to conclusion that while this might improve overall security by providing protection against passive adversary, it still doesn't help in case of active attacker (MITM or Sybil attacks).
+
 #### Global adversary
 
 #### Audit
