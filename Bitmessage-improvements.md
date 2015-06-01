@@ -1,4 +1,4 @@
-Here is brief list of things which might be improved in Bitmessage as protocol, as messaging system and as community. More important topics go first.
+Here is brief list of things which might be improved in Bitmessage as protocol, as messaging system and as community. More important and foremost topics go first.
 
 NOTE: This list might be incomplete, outdated or not accurate in some senses.
 
@@ -10,13 +10,15 @@ Main developer also [spend much less time](https://github.com/Bitmessage/PyBitme
 
 #### SHA-256 signatures
 
+PyBitmessage used SHA-1 hashes of messages for signatures (ecdsa-with-SHA1 scheme) for a long run, but SHA-1 was [considered deprecated](https://en.wikipedia.org/wiki/SHA-1) by a lot of vendors, and so more trustworthy signatures should be used intead. Fortunately, PyBitmessage recently started the first phase of SHA-256 switching ([\[1\]](https://github.com/yann2192/pyelliptic/issues/32), [\[2\]](https://github.com/Bitmessage/PyBitmessage/pull/792)) so after an upgrade period we can start using it.
+
+SHA-256 signatures support should be also added to all alternative Bitmessage implementations.
+
 #### Additional services
 
 #### Better curves
 
 #### PFS
-
-
 
 #### Lighten POW
 
