@@ -6,7 +6,7 @@ NOTE: This list might be incomplete, outdated or not accurate in some senses.
 
 There is no simple solution for this issue, it's just a matter of fact: being rather popular right after appearing in 2012 and 2013, Bitmessage community started losing its activity in 2014-2015. People still write new Bitmessage libraries and services but not that extensively.
 
-Main developer also [spend much less time](https://github.com/Bitmessage/PyBitmessage/graphs/contributors) on Bitmessage/PyBitmessage development.
+Main developer is also [spending much less time](https://github.com/Bitmessage/PyBitmessage/graphs/contributors) on Bitmessage/PyBitmessage development lately.
 
 #### SHA-256 signatures
 
@@ -14,7 +14,9 @@ PyBitmessage used SHA-1 hashes of messages for signatures (ecdsa-with-SHA1 schem
 
 SHA-256 signatures support should be also added to all alternative Bitmessage implementations.
 
-#### Additional services
+#### New node types
+
+There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in PyBitmessage regarding how service bitfield of net_addr is stored and processed. In particular, currently it's almost impossible to introduce new node type, e.g. gateway or mobile node. This should be fixed.
 
 #### Better curves
 
