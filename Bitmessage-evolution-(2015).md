@@ -20,7 +20,7 @@ There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in 
 
 #### PFS
 
-Bitmessage protocol doesn't imply any perfect forward secrecy, i.e. if attacker stoles private keys of some Bitmessage address, they can read all past messages intended for this address. While PFS might be hard to implement for asynchronous protocol, there are already few proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=3259), [\[2\]](https://www.reddit.com/r/bitmessage/comments/2lueer/are_past_comms_secure_if_your_keys_are_stolen_no/).
+Bitmessage protocol doesn't imply any perfect forward secrecy, i.e. if attacker stoles private keys of some Bitmessage address, it can read all past messages intended for this address. While PFS might be hard to implement for asynchronous protocol, there are already few proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=3259), [\[2\]](https://www.reddit.com/r/bitmessage/comments/2lueer/are_past_comms_secure_if_your_keys_are_stolen_no/).
 
 This feature probably will require new protocol version and a lot of work, but would be a great step forward in terms of security.
 
@@ -31,29 +31,29 @@ Bitmessage uses [Proof of Work](https://bitmessage.org/wiki/Proof_of_work) syste
 >The difficulty of the proof‐of‐work should be proportional to the size of the message and should be set such that an average computer must expend an average of four minutes of work in order to send a typical message. [↗](https://bitmessage.org/bitmessage.pdf)
 
 While this is one of the primary mechanisms, it leads to several disadvantages:
-* Even on desktop such hard CPU load may be unpleasant to just send a message and may discourage users to do so; for mobile client spend a half of hour for typical response is just irrealistic
+* Even on desktop such hard CPU load may be unpleasant to just send a message and may discourage users to do so; for mobile client spend a half of hour for typical response is simply irrealistic
 * Attacker can either [own the botnet](https://www.reddit.com/r/bitmessage/comments/1t6v7a/are_there_alternatives_to_pow_to_prevent_spam/ce6ztb7) or [write an optimized hash cracker for GPU](https://bitmessage.org/forum/index.php?topic=1666) and still flood the network with a lot of objects
 
-The problem with POW is what it should allow even weakest participant of the network to send the message, making the attack more and more practical. There are several ways to solve this issue:
-* Weak clients can use fewer TTL for the object
-* Weak clients can use some POW calculation gateway, which in its own turn, can use e.g. CAPTCHA mechanism to prevent spam
+The problem with POW is what it should allow even weakest participant of the network to send the message, making the attack practical. There are several ways to solve this issue:
+* Weak clients can use smaller TTL for the object
+* Weak clients can use some POW calculation gateway, which in its own turn, can use e.g. CAPTCHA mechanism to prevent flood/spam
 * Global POW can be lighten a bit and clients are encouraged to raise their own POW criteria if needed and add common network participants to the address book
 
 First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption. There were a lot of proposals including the POW alternatives ([\[1\]](https://bitmessage.org/forum/index.php?topic=2861), [\[2\]](https://bitmessage.org/forum/index.php?topic=2959), [\[3\]](https://bitmessage.org/forum/index.php?topic=2979), [\[4\]](https://bitmessage.org/forum/index.php?topic=3259)), but no real progress was made.
 
 #### Attachments
 
-Currently Bitmessage reference client supports only two simple message formats (UTF-8 encoded body or Subject + body), thus making it hard to send images or binary attachments (some people use Base64 for that). Protocol doesn't have any requirements on how messages are encoded so this could be easily implemented.
+Currently Bitmessage reference client supports only two simple message formats (UTF-8 encoded body or subject + body), thus making it hard to send images or binary attachments (some people use Base64 for that). Protocol doesn't have any requirements on how messages are encoded so this could be easily implemented.
 
-Some of attachments/headers proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=1553), [\[2\]](https://bitmessage.org/forum/index.php?topic=2841), [\[3\]](https://bitmessage.org/forum/index.php?topic=3320).
+Some of message attachments/headers proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=1553), [\[2\]](https://bitmessage.org/forum/index.php?topic=2841), [\[3\]](https://bitmessage.org/forum/index.php?topic=3320).
 
 #### GUI usability
 
-Continuing the previous section, people often complains on reference client usability. There is [some progress](https://bitmessage.org/forum/index.php?topic=4278) on improving this but most of [feature requests](https://bitmessage.org/wiki/Feature_request_list) are still not addressed.
+Continuing the previous section, people often complain about reference client usability. There is [some progress](https://bitmessage.org/forum/index.php?topic=4278) on improving this but most of [feature requests](https://bitmessage.org/wiki/Feature_request_list) are still not addressed.
 
 #### Streams
 
-[Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf) proposes streams as a solution for scalability issues. After 3 years of protocol adoption still only one stream (1) exists but it seems to be reference client already implements most of the functionality and only small heuristic fixes are required. [Here](http://bittext.ch/WL_8i8U_U6) is the explanation by main developer from the DevTalk mailing list.
+[Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf) proposes streams as a solution for scalability issues. After 3 years of protocol adoption still only one stream (1) exists but it seems to be that reference client already implements most of the functionality and only small heuristic fixes are required. [Here](http://bittext.ch/WL_8i8U_U6) is the explanation by main developer from the DevTalk mailing list.
 
 There were alternatives to streams proposed at forum but streams should be good enough (high adoption, well described, already implemented).
 
@@ -61,7 +61,7 @@ There were alternatives to streams proposed at forum but streams should be good 
 
 There are a lot of [attempts](https://bitmessage.org/wiki/Developer_Reference) to create implementations of Bitmessage protocols in various languages and alternative clients but the sad fact is: almost all of them are either abandoned or incomplete. The reference client is still the only way to use Bitmessage at desktop and quite a few libraries are actually usable.
 
-This is simlar to community issue: we need to fix it but it's not that simple to attract new users and developers to community.
+This is similar to community issue: we need to fix it but it's not that simple to attract new users and developers to community.
 
 #### Non-hashed addresses
 
@@ -83,7 +83,7 @@ While E2E encryption in an open communication system is not a panacea, it's stil
 
 #### Global adversary
 
-Bitmessage doesn't protect anonymity of sender against global adversary (as well as [Tor](https://svn.torproject.org/svn/projects/design-paper/tor-design.html#subsec:threat-model) if you proxy Bitmessage through it).
+Bitmessage doesn't protect anonymity of sender in case of global adversary (as well as [Tor](https://svn.torproject.org/svn/projects/design-paper/tor-design.html#subsec:threat-model) if you proxy Bitmessage through it).
 
 However, if sender cooperates with attacker, recepient can be deanonimized by the time of sending acknowledgmenet. [Whitepaper](https://bitmessage.org/bitmessage.pdf) proposes several solutions for this (section 7):
 * Node can specify that it won't send acknowledgements by using appropriate pubkey feature flag
@@ -99,4 +99,4 @@ The current curve shouldn't lead to any critical issues as long as Bitcoin uses 
 
 #### Audit
 
-There was [attempt](https://www.reddit.com/r/bitmessage/comments/2n871i/kristov_atlas_bitmessage_security_audit/) to organize crowdfuning campaign to audit Bitmessage but the process hadn't left the discussion/organization. There also were a lot analyzes and discussions like [this](https://bitmessage.org/forum/index.php?topic=1666) one at forum, reddit and github made by hobbyists. Probably just the fact of audit is not that important, Bitmessage's security certainly can be improved by maintaining the best practices and gaining popularity. Being popular and mature enough, it should eventually draw an experts attention.
+There was [attempt](https://www.reddit.com/r/bitmessage/comments/2n871i/kristov_atlas_bitmessage_security_audit/) to organize crowdfuning campaign to audit Bitmessage but the process hadn't left the discussion/organization stage. There also were a lot analyzes and discussions like [this](https://bitmessage.org/forum/index.php?topic=1666) at forum, reddit and github made by hobbyists. Probably just the fact of audit is not that important, Bitmessage's security certainly can be improved by maintaining the best practices and gaining popularity. Being popular and mature enough, it should eventually draw an experts attention.
