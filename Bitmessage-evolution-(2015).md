@@ -10,7 +10,7 @@ Main developer is also [spending much less time](https://github.com/Bitmessage/P
 
 #### SHA-256 signatures
 
-PyBitmessage used SHA-1 hashes of messages for signatures (ecdsa-with-SHA1 scheme) for a long run, but SHA-1 was [considered deprecated](https://en.wikipedia.org/wiki/SHA-1) by a lot of vendors, and so more trustworthy signatures should be used intead. Fortunately, PyBitmessage recently started the first phase of SHA-256 switching ([\[1\]](https://github.com/yann2192/pyelliptic/issues/32), [\[2\]](https://github.com/Bitmessage/PyBitmessage/pull/792)) so after an upgrade period we can start using it.
+PyBitmessage used SHA-1 hashes of messages for signatures (ecdsa-with-SHA1 scheme) for a long run, but SHA-1 was [considered deprecated](https://en.wikipedia.org/wiki/SHA-1) by a lot of vendors, and so more trustworthy signature hashes should be used intead. Fortunately, PyBitmessage recently started the first phase of SHA-256 switching ([\[1\]](https://github.com/yann2192/pyelliptic/issues/32), [\[2\]](https://github.com/Bitmessage/PyBitmessage/pull/792)) so after an upgrade period we can start using it.
 
 SHA-256 signatures support should be also added to all alternative Bitmessage implementations.
 
