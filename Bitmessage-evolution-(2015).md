@@ -75,13 +75,21 @@ There were at least four ([\[1\]](https://www.reddit.com/r/bitmessage/comments/1
 
 Saying that, there is no strong disapproval against this improvement, someone just needs to implement it.
 
-#### Global adversary
-
 #### TLS
 
 There is old outgoing [issue](https://github.com/Bitmessage/PyBitmessage/issues/264) for bringing enciphering of inter-node communicatons. Main developer [expressed](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-20543906) his approval of this feature but still no real progress was made. Several commenters [came](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-45957740) to conclusion that while this might improve overall security by providing protection against passive adversary, it still doesn't help in case of active attacker (MITM and Sybil attacks).
 
 While E2E encryption in an open communication system is not a panacea, it's still worth implementing. For example, Bitmessage already contains protection mechanisms against passive collectors by encrypting the pubkey and broadcast data. If all traffic between nodes is encrypted, passive attacker also won't be able to know which objects were originated by the node.
+
+#### Global adversary
+
+Bitmessage doesn't protect anonymity of sender against global adversary (as well as [Tor](https://svn.torproject.org/svn/projects/design-paper/tor-design.html#subsec:threat-model) if you proxy Bitmessage through it).
+
+However, if sender cooperates with attacker, recepient can be deanonimized by the time of sending acknowledgmenet. [Whitepaper](https://bitmessage.org/bitmessage.pdf) proposes several solutions for this (section 7):
+* Node can specify that it won't send acknowledgements by using appropriate pubkey feature flag
+* Node can wrap acknowledgement data inside another message and send it to some other (presumably fair) person, thus remain above suspicion; this technic can also be used to hide sender of the message
+
+This modes haven't yet been implemented in reference client, but worth to do to provide better anonymity for people who need it.
 
 #### Safer curves
 
