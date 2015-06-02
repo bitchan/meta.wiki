@@ -20,7 +20,20 @@ There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in 
 
 #### PFS
 
-#### Lighten POW
+#### POW
+
+Bitmessage uses [Proof of Work](https://bitmessage.org/wiki/Proof_of_work) system to [prevent flooding](https://bitmessage.org/forum/index.php/topic,1592.msg2378.html#msg2378) the network. [The difficulty of the proof‐of‐work should be proportional to the size of the message and should be set such that an average computer must expend an average of four minutes of work in order to send a typical message.](https://bitmessage.org/bitmessage.pdf)
+
+While this is one of the primary mechanisms, it leads to several disadvantages:
+* Even on desktop such hard CPU load may be unpleasant to just send a message and may discourage users to do so; for mobile client spend a half of hour for typical response is just irrealistic
+* Attacker can either [own the botnet](https://www.reddit.com/r/bitmessage/comments/1t6v7a/are_there_alternatives_to_pow_to_prevent_spam/ce6ztb7) or [write an optimized hash cracker for GPU](https://bitmessage.org/forum/index.php?topic=1666) and still flood the network with a lot of objects
+
+The problem with POW is what it should allow even weakest participant of the network to send the message, making the attack more and more practical. There are several ways to solve this issue:
+* Weak clients can use fewer TTL for the object
+* Weak clients can use some POW calculation gateway, which in its own turn, can use e.g. CAPTCHA mechanism to prevent spam
+* Global POW can be lighten a bit and clients are encouraged to raise their own POW criteria if needed and add common network participants to the address book
+
+First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption.
 
 #### Streams
 
