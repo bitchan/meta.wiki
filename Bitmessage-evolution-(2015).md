@@ -33,7 +33,7 @@ The problem with POW is what it should allow even weakest participant of the net
 * Weak clients can use some POW calculation gateway, which in its own turn, can use e.g. CAPTCHA mechanism to prevent spam
 * Global POW can be lighten a bit and clients are encouraged to raise their own POW criteria if needed and add common network participants to the address book
 
-First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption.There are also a lot of 
+First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption. There were a lot of proposals including the POW alternatives ([\[1\]](https://bitmessage.org/forum/index.php?topic=2861), [\[2\]](https://bitmessage.org/forum/index.php?topic=2959), [\[3\]](https://bitmessage.org/forum/index.php?topic=2979), [\[4\]](https://bitmessage.org/forum/index.php?topic=3259)), but no real progress was made.
 
 #### Attachments
 
