@@ -18,8 +18,6 @@ SHA-256 signatures support should be also added to all alternative Bitmessage im
 
 There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in PyBitmessage regarding how service bitfield of net_addr is stored and processed. In particular, currently it's almost impossible to introduce new node type, e.g. gateway or mobile node. This should be fixed.
 
-#### Better curves
-
 #### PFS
 
 #### Lighten POW
@@ -51,6 +49,12 @@ Saying that, there is no strong disapproval against this improvement, someone ju
 There is old outgoing [issue](https://github.com/Bitmessage/PyBitmessage/issues/264) for bringing enciphering of inter-node communicatons. Main developer [expressed](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-20543906) his approval of this feature but still no real progress was made. Several commenters [came](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-45957740) to conclusion that while this might improve overall security by providing protection against passive adversary, it still doesn't help in case of active attacker (MITM and Sybil attacks).
 
 While E2E encryption in an open communication system is not a panacea, it's still worth implementing. For example, Bitmessage already contains protection mechanisms against passive collectors by encrypting the pubkey and broadcast data. If all traffic between nodes is encrypted, passive attacker also won't be able know which objects were originated by the node.
+
+#### Safer curves
+
+Bitmessage currently uses [secp256k1 curve](https://en.bitcoin.it/wiki/Secp256k1) (aka K-256) for ECDSA and ECIES operations (probably because of Bitcoin's high adoption of this curve), but some cryptographers [recommend](http://safecurves.cr.yp.to/) to use safer curves like Curve25519/Ed25519.
+
+The current curve shouldn't lead to any critical issues as long as Bitcoin uses it, but we still may consider the switch because it should be relatively easy to do (depsite the upgrade period and compatibility breakage with old versions of protocol).
 
 #### Audit
 
