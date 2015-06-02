@@ -20,6 +20,10 @@ There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in 
 
 #### PFS
 
+Bitmessage protocol doesn't imply any perfect forward secrecy, i.e. if attacker stoles private keys of some Bitmessage address, they can read all messages intented for this address. While PFS might be hard to implement for asynchronous protocol, there are already few proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=3259), [\[2\]](https://www.reddit.com/r/bitmessage/comments/2lueer/are_past_comms_secure_if_your_keys_are_stolen_no/).
+
+This feature probably will require new protocol version and a lot of work, but should be a great step forward in terms of security.
+
 #### POW
 
 Bitmessage uses [Proof of Work](https://bitmessage.org/wiki/Proof_of_work) system to [prevent flooding](https://bitmessage.org/forum/index.php/topic,1592.msg2378.html#msg2378) the network.
