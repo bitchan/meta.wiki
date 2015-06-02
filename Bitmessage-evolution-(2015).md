@@ -22,7 +22,9 @@ There are [some bugs](https://github.com/Bitmessage/PyBitmessage/issues/772) in 
 
 #### POW
 
-Bitmessage uses [Proof of Work](https://bitmessage.org/wiki/Proof_of_work) system to [prevent flooding](https://bitmessage.org/forum/index.php/topic,1592.msg2378.html#msg2378) the network. [The difficulty of the proof‐of‐work should be proportional to the size of the message and should be set such that an average computer must expend an average of four minutes of work in order to send a typical message.](https://bitmessage.org/bitmessage.pdf)
+Bitmessage uses [Proof of Work](https://bitmessage.org/wiki/Proof_of_work) system to [prevent flooding](https://bitmessage.org/forum/index.php/topic,1592.msg2378.html#msg2378) the network.
+
+>The difficulty of the proof‐of‐work should be proportional to the size of the message and should be set such that an average computer must expend an average of four minutes of work in order to send a typical message. [↗](https://bitmessage.org/bitmessage.pdf)
 
 While this is one of the primary mechanisms, it leads to several disadvantages:
 * Even on desktop such hard CPU load may be unpleasant to just send a message and may discourage users to do so; for mobile client spend a half of hour for typical response is just irrealistic
@@ -40,6 +42,8 @@ First two variants should be enough, but in long run POW issue should be reconsi
 #### Streams
 
 [Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf) proposes streams as a solution for scalability issues. After 3 years of protocol adoption still only one stream (1) exists but it seems to be reference client already implements most of the functionality and only small heuristic fixes are required. [Here](http://bittext.ch/WL_8i8U_U6) is the explanation by main developer from the DevTalk mailing list.
+
+There were alternative proposals at forum but streams should be good enough.
 
 #### Alternative implementations
 
