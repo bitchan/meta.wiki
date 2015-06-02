@@ -33,11 +33,13 @@ The problem with POW is what it should allow even weakest participant of the net
 * Weak clients can use some POW calculation gateway, which in its own turn, can use e.g. CAPTCHA mechanism to prevent spam
 * Global POW can be lighten a bit and clients are encouraged to raise their own POW criteria if needed and add common network participants to the address book
 
-First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption.
+First two variants should be enough, but in long run POW issue should be reconsidered because it may prevent Bitmessage to gain high adoption.There are also a lot of 
+
+#### Attachments
 
 #### Streams
 
-[Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf)
+[Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf) proposes streams as a solution for scalability issues. After 3 years of protocol adoption still only one stream (1) exists but it seems to be reference client already implements most of the functionality and only small heuristic fixes are required. [Here](http://bittext.ch/WL_8i8U_U6) is the explanation by main developer from the DevTalk mailing list.
 
 #### Alternative implementations
 
