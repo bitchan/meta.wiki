@@ -37,6 +37,8 @@ First two variants should be enough, but in long run POW issue should be reconsi
 
 #### Streams
 
+[Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf)
+
 #### Alternative implementations
 
 There are a lot of [attempts](https://bitmessage.org/wiki/Developer_Reference) to create implementations of Bitmessage protocols in various languages and alternative clients but the sad fact is: almost all of them are either abandoned or incomplete. The reference client is still the only way to use Bitmessage at desktop and quite a few libraries are actually usable.
@@ -61,7 +63,7 @@ Saying that, there is no strong disapproval against this improvement, someone ju
 
 There is old outgoing [issue](https://github.com/Bitmessage/PyBitmessage/issues/264) for bringing enciphering of inter-node communicatons. Main developer [expressed](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-20543906) his approval of this feature but still no real progress was made. Several commenters [came](https://github.com/Bitmessage/PyBitmessage/issues/264#issuecomment-45957740) to conclusion that while this might improve overall security by providing protection against passive adversary, it still doesn't help in case of active attacker (MITM and Sybil attacks).
 
-While E2E encryption in an open communication system is not a panacea, it's still worth implementing. For example, Bitmessage already contains protection mechanisms against passive collectors by encrypting the pubkey and broadcast data. If all traffic between nodes is encrypted, passive attacker also won't be able know which objects were originated by the node.
+While E2E encryption in an open communication system is not a panacea, it's still worth implementing. For example, Bitmessage already contains protection mechanisms against passive collectors by encrypting the pubkey and broadcast data. If all traffic between nodes is encrypted, passive attacker also won't be able to know which objects were originated by the node.
 
 #### Safer curves
 
