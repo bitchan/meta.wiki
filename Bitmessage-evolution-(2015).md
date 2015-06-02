@@ -39,11 +39,19 @@ First two variants should be enough, but in long run POW issue should be reconsi
 
 #### Attachments
 
+Currently Bitmessage reference client supports only two simple message formats (UTF-8 encoded body or Subject + body), thus making it hard to send images or binary attachments (some people use Base64 for that). Protocol doesn't have any requirements on how messages are encoded so this could be easily implemented.
+
+Some of attachments/headers proposals: [\[1\]](https://bitmessage.org/forum/index.php?topic=1553), [\[2\]](https://bitmessage.org/forum/index.php?topic=2841), [\[3\]](https://bitmessage.org/forum/index.php?topic=3320).
+
+#### GUI usability
+
+Continuing the previous section, people often complains on reference client usability. There is [some progress](https://bitmessage.org/forum/index.php?topic=4278) on improving this but most of [feature requests](https://bitmessage.org/wiki/Feature_request_list) are still not addressed.
+
 #### Streams
 
 [Bitmessage whitepaper](https://bitmessage.org/bitmessage.pdf) proposes streams as a solution for scalability issues. After 3 years of protocol adoption still only one stream (1) exists but it seems to be reference client already implements most of the functionality and only small heuristic fixes are required. [Here](http://bittext.ch/WL_8i8U_U6) is the explanation by main developer from the DevTalk mailing list.
 
-There were alternative proposals at forum but streams should be good enough.
+There were alternatives to streams proposed at forum but streams should be good enough (high adoption, well described, already implemented).
 
 #### Alternative implementations
 
