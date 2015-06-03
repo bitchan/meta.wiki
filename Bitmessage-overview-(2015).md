@@ -85,7 +85,7 @@ While E2E encryption in an open communication system is not a panacea, it's stil
 
 Bitmessage doesn't protect anonymity of sender in case of global adversary (as well as [Tor](https://svn.torproject.org/svn/projects/design-paper/tor-design.html#subsec:threat-model) if you proxy Bitmessage through it).
 
-However, if sender cooperates with attacker, recepient can be deanonimized by the time of sending acknowledgmenet. [Whitepaper](https://bitmessage.org/bitmessage.pdf) proposes several solutions for this (section 7):
+However, if sender cooperates with attacker, recepient can also be deanonimized by the time of sending acknowledgmenet. [Whitepaper](https://bitmessage.org/bitmessage.pdf) proposes several solutions for this (section 7):
 * Node can specify that it won't send acknowledgements by using appropriate pubkey feature flag
 * Node can wrap acknowledgement data inside another message and send it to some other (presumably fair) person, thus remain above suspicion; this technic can also be used to hide sender of the message
 
